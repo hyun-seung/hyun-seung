@@ -26,6 +26,15 @@
 
 ---
 
+## 🌱 Open Source Contributions
+
+| Project | Contribution | PR |
+| :--- | :--- | :---: |
+| [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 활성화 시 기본 CLI 계정의 사용량이 누락되는 문제 해결 | [🟣 Merged #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67) |
+| [Orca](https://github.com/stablyai/orca) | 여러 워크스페이스의 채팅을 동시에 확인할 수 있는 분할 화면 기능 제안 및 구현 | [🟢 Open #76832](https://github.com/stablyai/orca/pull/76832) |
+
+---
+
 ## 🛠️ Tech Stacks
 
 <div align="center">
