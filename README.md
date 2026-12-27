@@ -26,6 +26,31 @@
 
 ---
 
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3><a href="https://github.com/hyun-seung/usage-buddy">UsageBuddy</a></h3>
+      <p>macOS 메뉴바에서 여러 Codex 계정의 <strong>남은 한도와 초기화 시각</strong>을 한눈에 보여 줍니다.</p>
+      <p>남은 한도가 설정한 기준(10·20·30%) 이하로 떨어지거나 초기화될 때 알림을 받을 수 있습니다.</p>
+      <p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code></p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <a href="https://github.com/hyun-seung/usage-buddy/blob/main/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/main/docs/assets/menu-preview.png" width="320" alt="UsageBuddy 메뉴바 예시 화면. 개인 계정 68%, 업무 계정 24%와 각 계정의 초기화까지 남은 시간"></a>
+    </td>
+  </tr>
+</table>
+
+| Project | 주요 기능 | Tech Stack |
+| :--- | :--- | :--- |
+| [메시징 서비스](https://github.com/hyun-seung/High-throughput-event-platform) | 고객별 요청 속도와 월간 사용량을 제한하고, 중복 요청에는 기존 접수 번호를 반환합니다. | `Spring Boot` `Kafka` `Redis` |
+| [여모아](https://github.com/hyun-seung/yeomoa) | 동행자와 가고 싶은 장소에 투표하고, 여행 경비를 사람별 비율이나 금액에 따라 정산합니다. | `Spring Boot` `PostgreSQL` |
+| [Confluence Folder Sync](https://github.com/hyun-seung/confluence-folder-sync) | Obsidian과 Confluence 양쪽에서 수정한 문서를 비교해 필요한 부분만 골라 병합합니다. | `JavaScript` `Obsidian` |
+| [ai-workflow](https://github.com/hyun-seung/ai-workflow) | Orca에서 코드 구현과 검토를 서로 다른 AI 세션에 맡기고, 수정 후 재검증까지 관리합니다. | `Python` `SQLite` |
+
+---
+
 ## 🌱 Open Source Contributions
 
 | Project | Contribution | PR |
