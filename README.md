@@ -33,21 +33,25 @@
     <td width="62%" valign="middle">
       <h3><a href="https://github.com/hyun-seung/usage-buddy">UsageBuddy</a></h3>
       <p>macOS 메뉴바에서 여러 Codex 계정의 <strong>남은 한도와 초기화 시각</strong>을 한눈에 보여 줍니다.</p>
-      <p>남은 한도가 설정한 기준(10·20·30%) 이하로 떨어지거나 초기화될 때 알림을 받을 수 있습니다.</p>
+      <p>잔여 한도가 10·20·30% 중 선택한 기준 이하로 줄거나 초기화되면 알려 줍니다.</p>
       <p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code></p>
     </td>
     <td width="38%" align="center" valign="middle">
       <a href="https://github.com/hyun-seung/usage-buddy/blob/main/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/main/docs/assets/menu-preview.png" width="320" alt="UsageBuddy 메뉴바 예시 화면. 개인 계정 68%, 업무 계정 24%와 각 계정의 초기화까지 남은 시간"></a>
     </td>
   </tr>
+  <tr>
+    <td width="62%" valign="middle">
+      <h3><a href="https://github.com/hyun-seung/confluence-folder-sync">Confluence Folder Sync</a></h3>
+      <p>Obsidian에서 <strong>Confluence Cloud 문서</strong>를 골라 양방향으로 동기화하는 플러그인입니다.</p>
+      <p>양쪽에서 같은 문서를 수정했다면 두 버전을 비교해 필요한 부분만 합칠 수 있습니다.</p>
+      <p><code>JavaScript</code> <code>Obsidian API</code> <code>Confluence REST API</code></p>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <a href="https://github.com/hyun-seung/confluence-folder-sync/blob/main/assets/sync-review-ko.png"><img src="https://raw.githubusercontent.com/hyun-seung/confluence-folder-sync/main/assets/sync-review-ko.png" width="320" alt="Confluence Folder Sync의 문서 목록과 로컬·원격 버전 비교 화면"></a>
+    </td>
+  </tr>
 </table>
-
-| Project | 주요 기능 | Tech Stack |
-| :--- | :--- | :--- |
-| [메시징 서비스](https://github.com/hyun-seung/High-throughput-event-platform) | 고객별 요청 속도와 월간 사용량을 제한하고, 중복 요청에는 기존 접수 번호를 반환합니다. | `Spring Boot` `Kafka` `Redis` |
-| [여모아](https://github.com/hyun-seung/yeomoa) | 동행자와 가고 싶은 장소에 투표하고, 여행 경비를 사람별 비율이나 금액에 따라 정산합니다. | `Spring Boot` `PostgreSQL` |
-| [Confluence Folder Sync](https://github.com/hyun-seung/confluence-folder-sync) | Obsidian과 Confluence 양쪽에서 수정한 문서를 비교해 필요한 부분만 골라 병합합니다. | `JavaScript` `Obsidian` |
-| [ai-workflow](https://github.com/hyun-seung/ai-workflow) | Orca에서 코드 구현과 검토를 서로 다른 AI 세션에 맡기고, 수정 후 재검증까지 관리합니다. | `Python` `SQLite` |
 
 ---
 
