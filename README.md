@@ -26,6 +26,39 @@
 
 ---
 
+## 🛠️ Tech Stacks
+
+<div align="center">
+
+### ☕ Language  
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=OpenJDK&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=PostgreSQL&logoColor=white" />
+<img src="https://img.shields.io/badge/Shell-5391FE?style=for-the-badge&logo=GNU-Bash&logoColor=white" />
+<br/><br/>
+
+### 🌿 Spring & Backend Framework  
+<img src="https://img.shields.io/badge/Spring%20Core-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=Spring%20Boot&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=Spring%20Security&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20AOP-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" />
+<img src="https://img.shields.io/badge/MyBatis-000000?style=for-the-badge&logo=MyBatis&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Reactor%20Netty-5A45FF?style=for-the-badge&logo=React&logoColor=white" />
+<br/><br/>
+
+### 🗄️ Database  
+<img src="https://img.shields.io/badge/Altibase-F43059?style=for-the-badge&logo=Databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=Redis&logoColor=white" />
+<br/><br/>
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -61,39 +94,6 @@
 | :--- | :--- | :---: |
 | [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 활성화 시 기본 CLI 계정의 사용량이 누락되는 문제 해결 | [🟣 Merged #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67) |
 | [Orca](https://github.com/stablyai/orca) | 여러 워크스페이스의 채팅을 동시에 확인할 수 있는 분할 화면 기능 제안 및 구현 | [🟢 Open #76832](https://github.com/stablyai/orca/pull/76832) |
-
----
-
-## 🛠️ Tech Stacks
-
-<div align="center">
-
-### ☕ Language  
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=OpenJDK&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=PostgreSQL&logoColor=white" />
-<img src="https://img.shields.io/badge/Shell-5391FE?style=for-the-badge&logo=GNU-Bash&logoColor=white" />
-<br/><br/>
-
-### 🌿 Spring & Backend Framework  
-<img src="https://img.shields.io/badge/Spring%20Core-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=Spring%20Boot&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=Spring%20Security&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20AOP-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Data%20JPA-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" />
-<img src="https://img.shields.io/badge/MyBatis-000000?style=for-the-badge&logo=MyBatis&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=for-the-badge&logo=Spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Reactor%20Netty-5A45FF?style=for-the-badge&logo=React&logoColor=white" />
-<br/><br/>
-
-### 🗄️ Database  
-<img src="https://img.shields.io/badge/Altibase-F43059?style=for-the-badge&logo=Databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=Redis&logoColor=white" />
-<br/><br/>
-
-</div>
 
 ---
 
