@@ -90,10 +90,13 @@
 
 ## 🌱 Open Source Contributions
 
-| Project | Contribution | PR & Status |
-| :--- | :--- | :---: |
-| [**Spring for Apache Kafka**](https://github.com/spring-projects/spring-kafka) | `RetryingDeserializer`에서 재시도에 성공해도 데이터 앞부분이 누락될 수 있는 [버그](https://github.com/spring-projects/spring-kafka/issues/5152) 수정<br>각 시도에 별도의 `ByteBuffer` 뷰를 제공해 원본 상태를 보존하고 회귀 테스트 추가 | [🟣 Merged #5153](https://github.com/spring-projects/spring-kafka/pull/5153 "Fixed silent data truncation in RetryingDeserializer by giving each attempt a fresh ByteBuffer view. Added regression tests for partial reads and null input.")<br>[🔵 Backported to 4.1.x](https://github.com/spring-projects/spring-kafka/commit/347ff52447231a95d08bcc329e0a3db3cf7aea49) |
-| [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 활성화 시 기본 CLI 계정의 사용량이 누락되는 문제 해결 | [🟣 Merged #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67) |
+| Project | Contribution | Merged | Release |
+| :--- | :--- | :---: | :---: |
+| [**Spring for Apache Kafka**](https://github.com/spring-projects/spring-kafka) | 메시지를 일부 읽고 실패한 뒤 다시 시도하면 앞부분이 빠지는 [문제](https://github.com/spring-projects/spring-kafka/issues/5152) 수정<br>`RetryingDeserializer`가 매번 같은 위치에서 읽도록 `ByteBuffer` 상태를 보존하고 회귀 테스트 추가 | [🟣 #5153](https://github.com/spring-projects/spring-kafka/pull/5153 "Fixed a bug that could silently truncate messages on retry. Added regression tests to verify that each attempt reads the full payload.")<br>2026.12.31 | [4.2.2 목표](https://github.com/spring-projects/spring-kafka/milestone/310)<br>[🔵 Backported to 4.1.x](https://github.com/spring-projects/spring-kafka/commit/347ff52447231a95d08bcc329e0a3db3cf7aea49) |
+| [Orca](https://github.com/stablyai/orca) | 한글 봇 이름을 정확히 입력해도 검색되지 않던 문제 수정<br>검색 결과에서 사라진 봇에 작업이 잘못 전송되지 않도록 수정 | [🟣 #87199](https://github.com/stablyai/orca/pull/87199) · [🟣 #87198](https://github.com/stablyai/orca/pull/87198)<br>2026.12.28 | [v1.4.326](https://github.com/stablyai/orca/releases/tag/v1.4.326)<br>2026.12.29 |
+| [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 기능을 켜면 기본 CLI 계정의 사용량이 화면에서 사라지는 문제 수정 | [🟣 #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67)<br>2026.12.02 | [v0.11.3](https://github.com/dutchakdev/paseo-plugin-account-switcher/releases/tag/v0.11.3)<br>2026.12.03 |
+
+날짜는 한국 시간 기준입니다. Orca 두 건은 [v1.4.325 태그](https://github.com/stablyai/orca/tree/v1.4.325)에 포함됐으며, 공개 릴리스 노트는 v1.4.326에서 확인할 수 있습니다.
 
 ---
 
