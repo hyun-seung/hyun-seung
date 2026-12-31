@@ -90,10 +90,10 @@
 
 ## 🌱 Open Source Contributions
 
-| Project | Contribution | PR |
+| Project | Contribution | PR & Status |
 | :--- | :--- | :---: |
+| [**Spring for Apache Kafka**](https://github.com/spring-projects/spring-kafka) | `RetryingDeserializer`에서 재시도에 성공해도 데이터 앞부분이 누락될 수 있는 [버그](https://github.com/spring-projects/spring-kafka/issues/5152) 수정<br>각 시도에 별도의 `ByteBuffer` 뷰를 제공해 원본 상태를 보존하고 회귀 테스트 추가 | [🟣 Merged #5153](https://github.com/spring-projects/spring-kafka/pull/5153 "Fixed silent data truncation in RetryingDeserializer by giving each attempt a fresh ByteBuffer view. Added regression tests for partial reads and null input.")<br>[🔵 Backported to 4.1.x](https://github.com/spring-projects/spring-kafka/commit/347ff52447231a95d08bcc329e0a3db3cf7aea49) |
 | [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 활성화 시 기본 CLI 계정의 사용량이 누락되는 문제 해결 | [🟣 Merged #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67) |
-| [Orca](https://github.com/stablyai/orca) | 여러 워크스페이스의 채팅을 동시에 확인할 수 있는 분할 화면 기능 제안 및 구현 | [🟢 Open #76832](https://github.com/stablyai/orca/pull/76832) |
 
 ---
 
