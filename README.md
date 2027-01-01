@@ -99,8 +99,6 @@
 | [Orca](https://github.com/stablyai/orca) | 검색 결과에서 사라진 봇에 작업이 잘못 전송되지 않도록 수정 | [🟣 #87198](https://github.com/stablyai/orca/pull/87198)<br>2026.12.28 | [v1.4.326](https://github.com/stablyai/orca/releases/tag/v1.4.326)<br>2026.12.29 |
 | [Paseo Account Switcher](https://github.com/dutchakdev/paseo-plugin-account-switcher) | 계정 전환 기능을 켜면 기본 CLI 계정의 사용량이 화면에서 사라지는 문제 수정 | [🟣 #67](https://github.com/dutchakdev/paseo-plugin-account-switcher/pull/67)<br>2026.12.02 | [v0.11.3](https://github.com/dutchakdev/paseo-plugin-account-switcher/releases/tag/v0.11.3)<br>2026.12.03 |
 
-날짜는 한국 시간 기준입니다. Orca 두 건은 [v1.4.325 태그](https://github.com/stablyai/orca/tree/v1.4.325)에 포함됐으며, 공개 릴리스 노트는 v1.4.326에서 확인할 수 있습니다.
-
 ---
 
 ## 🏆 Certifications
