@@ -1,4 +1,4 @@
-"""Record the first stable GitHub release containing each fix for GH-5152."""
+"""Record the first stable GitHub release containing each Spring Kafka contribution."""
 import json
 import re
 import subprocess
@@ -8,8 +8,10 @@ from zoneinfo import ZoneInfo
 
 REPO = "spring-projects/spring-kafka"
 FIXES = {
-    "4.2": "9319ee546c744b0b34ded4a9830696d236dee89b",
-    "4.1": "347ff52447231a95d08bcc329e0a3db3cf7aea49",
+    (5153, "4.2"): "9319ee546c744b0b34ded4a9830696d236dee89b",
+    (5153, "4.1"): "347ff52447231a95d08bcc329e0a3db3cf7aea49",
+    (5154, "4.2"): "284e463d494976a7961b731aab60b05c1c2b4f36",
+    (5154, "4.1"): "e0b7eef290fc40b120e5a65f355fc2c4e412f0c1",
 }
 SINCE = "2026-12-31T01:32:53Z"
 
@@ -35,11 +37,11 @@ def includes(sha, tag):
 
 
 def update(text, candidates, contains):
-    for series, sha in FIXES.items():
-        start = f"<!-- kafka-{series} -->"
-        end = f"<!-- /kafka-{series} -->"
+    for (pr, series), sha in FIXES.items():
+        start = f"<!-- kafka-{pr}-{series} -->"
+        end = f"<!-- /kafka-{pr}-{series} -->"
         if text.count(start) != 1 or text.count(end) != 1:
-            raise ValueError(f"Expected one release slot for {series}")
+            raise ValueError(f"Expected one release slot for #{pr} {series}")
         before, rest = text.split(start)
         current, after = rest.split(end)
         if "\n" in current or "|" in current:
@@ -59,7 +61,7 @@ def update(text, candidates, contains):
                 link = f"[{tag}](https://github.com/{REPO}/releases/tag/{tag})"
                 prefix = "<br>" if series == "4.1" else ""
                 text = before + start + prefix + f"{link}<br>{kst:%Y.%m.%d}" + end + after
-                print(f"Found {tag} for {sha[:7]}")
+                print(f"Found {tag} for #{pr} ({sha[:7]})")
                 break
     return text
 
