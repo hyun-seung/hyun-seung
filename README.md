@@ -65,12 +65,13 @@
   <tr>
     <td width="62%" valign="middle">
       <h3><a href="https://github.com/hyun-seung/usage-buddy">UsageBuddy</a></h3>
-      <p>macOS 메뉴바에서 여러 Codex 계정의 <strong>남은 한도와 초기화 시각</strong>을 한눈에 보여 줍니다.</p>
-      <p>잔여 한도가 10·20·30% 중 선택한 기준 이하로 줄거나 초기화되면 알려 줍니다.</p>
+      <p>Mac 메뉴바에서 여러 Codex 계정의 <strong>잔여 한도와 초기화 시각</strong>을 확인하고, 계정마다 알림을 받을 구간을 고를 수 있습니다.</p>
+      <p>작은 화면에서는 숫자나 원형 게이지로 표시하고, 메뉴바가 가려져도 <kbd>⌥ U</kbd>로 요약을 열 수 있습니다.</p>
       <p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code></p>
+      <p><a href="https://github.com/hyun-seung/usage-buddy/blob/main/CHANGELOG.md">0.7.1 변경 내역</a> · <a href="https://github.com/hyun-seung/usage-buddy#claude-code-연결">Claude Code 연동 안내 (실험 기능)</a></p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <a href="https://github.com/hyun-seung/usage-buddy/blob/main/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/main/docs/assets/menu-preview.png" width="320" alt="UsageBuddy 메뉴바 예시 화면. 개인 계정 68%, 업무 계정 24%와 각 계정의 초기화까지 남은 시간"></a>
+      <a href="https://github.com/hyun-seung/usage-buddy/blob/main/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/main/docs/assets/menu-preview.png?v=0.7.1" width="320" alt="UsageBuddy의 5시간 한도 예시. 개인 계정 68%, 업무 계정 24%와 각 구간의 초기화까지 남은 시간"></a>
     </td>
   </tr>
   <tr>
