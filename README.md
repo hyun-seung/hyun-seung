@@ -64,14 +64,16 @@
 <table>
   <tr>
     <td width="62%" valign="middle">
-      <h3><a href="https://github.com/hyun-seung/usage-buddy">UsageBuddy</a></h3>
+      <h3><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/v0.8.0/docs/assets/app-icon.png" width="28" alt="노란 오리 아이콘" /> <a href="https://github.com/hyun-seung/usage-buddy">UsageBuddy 0.8.0</a></h3>
       <p>Mac 메뉴바에서 여러 Codex 계정의 <strong>잔여 한도와 초기화 시각</strong>을 확인하고, 계정마다 알림을 받을 구간을 고를 수 있습니다.</p>
-      <p>작은 화면에서는 숫자나 원형 게이지로 표시하고, 메뉴바가 가려져도 <kbd>⌥ U</kbd>로 요약을 열 수 있습니다.</p>
+      <p>계정별 <strong>오리·토끼·곰 캐릭터</strong>에 잔량이 줄어들수록 노란 수면이 내려갑니다. 숫자·원형 게이지도 지원하고, 메뉴바가 가려져도 <kbd>⌥ U</kbd>로 요약을 열 수 있습니다.</p>
       <p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code></p>
-      <p><a href="https://github.com/hyun-seung/usage-buddy/blob/main/CHANGELOG.md">0.7.1 변경 내역</a> · <a href="https://github.com/hyun-seung/usage-buddy#claude-code-연결">Claude Code 연동 안내 (실험 기능)</a></p>
+      <p><a href="https://github.com/hyun-seung/usage-buddy/releases/download/v0.8.0/UsageBuddy-0.8.0-13-universal-local.dmg"><strong>DMG 다운로드</strong></a> · <a href="https://github.com/hyun-seung/usage-buddy#다운로드와-설치">설치 방법</a> · <a href="https://github.com/hyun-seung/usage-buddy/releases/tag/v0.8.0">0.8.0 릴리스</a></p>
+      <p><a href="https://github.com/hyun-seung/usage-buddy#claude-code-연결">Claude Code 연동 안내 (실험 기능)</a></p>
+      <p><sub>macOS 14 이상 대상 · 사전 릴리스 · Apple 공증 미적용으로 실행이 차단될 수 있습니다.</sub></p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <a href="https://github.com/hyun-seung/usage-buddy/blob/main/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/main/docs/assets/menu-preview.png?v=0.7.1" width="320" alt="UsageBuddy의 5시간 한도 예시. 개인 계정 68%, 업무 계정 24%와 각 구간의 초기화까지 남은 시간"></a>
+      <a href="https://github.com/hyun-seung/usage-buddy/blob/v0.8.0/docs/assets/menu-preview.png"><img src="https://raw.githubusercontent.com/hyun-seung/usage-buddy/v0.8.0/docs/assets/menu-preview.png" width="320" alt="UsageBuddy 0.8.0 예시. 개인 계정은 오리로 잔여 68%, 업무 계정은 토끼로 24%를 표시하며 초기화까지 남은 시간을 보여줍니다."></a>
     </td>
   </tr>
   <tr>
